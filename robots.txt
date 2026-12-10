@@ -1,0 +1,16 @@
+# NimbleBay Studios - Robots Policy
+# Explicitly allows Google Search and Google AdMob crawlers to verify
+# /app-ads.txt and /privacy/ for Google Play & AdMob compliance.
+
+User-agent: Googlebot
+Allow: /
+Allow: /app-ads.txt
+Allow: /privacy/
+
+User-agent: AdsBot-Google
+Allow: /
+Allow: /app-ads.txt
+Allow: /privacy/
+
+User-agent: *
+Allow: /

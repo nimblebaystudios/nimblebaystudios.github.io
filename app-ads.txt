@@ -1,0 +1,20 @@
+# ==============================================================================
+# NimbleBay Studios - Authorized Sellers for Apps (app-ads.txt)
+# Live URL: https://nimblebaystudios.github.io/app-ads.txt
+# ==============================================================================
+#
+# HOW TO ACTIVATE ONCE YOU HAVE YOUR GOOGLE ADMOB ACCOUNT:
+# 1. Sign in to https://admob.google.com/
+# 2. Go to: Apps -> View all apps -> app-ads.txt -> "How to set up app-ads.txt"
+# 3. Copy the exact single line Google gives you. It will look like this:
+#
+#    google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# 4. Paste your real line on a new line below (WITHOUT a '#' in front of it!),
+#    replacing pub-XXXXXXXXXXXXXXXX with your real 16-digit AdMob Publisher ID.
+# 5. Save and upload this updated file to your GitHub repository.
+#    Google AdMob usually verifies it within 24 hours.
+# ==============================================================================
+
+# Paste your real Google AdMob line directly below this line (remove the #):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

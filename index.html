@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"
+  />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#090e1a" />
+  <title>NimbleBay Studios — Indie Mobile Game Studio | Auckland, NZ</title>
+  <meta
+    name="description"
+    content="NimbleBay Studios is an independent mobile game studio in Auckland, New Zealand crafting vibrant, tactile, family-friendly 3D games. Creators of Trolley Rush! (World Tour: Auckland)."
+  />
+
+  <!-- Open Graph Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NimbleBay Studios — Small studio. Big joyful worlds." />
+  <meta
+    property="og:description"
+    content="Independent mobile game studio in Auckland, New Zealand crafting vibrant, family-friendly 3D games. Creators of Trolley Rush!"
+  />
+  <meta property="og:image" content="./assets/trolley-rush-feature.jpg" />
+
+  <!-- Favicons generated from NimbleBayStudios_Icon.png -->
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======================================================================
+       STICKY NAVIGATION BAR
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#top" aria-label="NimbleBay Studios Home">
+        <img
+          class="brand-icon"
+          src="./assets/nimblebay-icon.png"
+          alt="NimbleBay Studios sailboat emblem"
+          width="36"
+          height="36"
+        />
+        <span class="brand-wordmark">
+          <span class="brand-name">NimbleBay</span>
+          <span class="brand-sub">Studios · NZ</span>
+        </span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#studio">Studio</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#craft">Craft</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-privacy" href="./privacy/">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         1. HERO SECTION
+         ==================================================================== -->
+    <section id="top" class="hero" aria-label="Introduction">
+      <canvas id="tech-grid-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-coords">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>36.8485° S · 174.7633° E // AUCKLAND, NEW ZEALAND</span>
+          </div>
+
+          <div class="hero-brand-lockup">
+            <img
+              class="hero-emblem"
+              src="./assets/nimblebay-icon.png"
+              alt="NimbleBay Studios Icon"
+              width="72"
+              height="72"
+            />
+            <div>
+              <span class="hero-studio-label">Independent Game Studio</span>
+              <p class="hero-studio-name">NimbleBay Studios</p>
+            </div>
+          </div>
+
+          <h1 class="hero-tagline">
+            Small studio.<br />
+            <span class="accent-gold">Big joyful worlds.</span>
+          </h1>
+
+          <p class="hero-subcopy">
+            We build bright, tactile, family-friendly 3D mobile games from the shores of
+            Auckland — engineered for crisp 60fps gameplay, immediate delight, and zero
+            forced interruptions.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#games">
+              <span>Explore Trolley Rush!</span>
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#studio">About the Studio</a>
+          </div>
+
+          <div class="hero-telemetry">
+            <div class="telemetry-item">
+              <span class="telemetry-label">Base of Operations</span>
+              <span class="telemetry-value">Auckland, NZ</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">Flagship Release</span>
+              <span class="telemetry-value">Trolley Rush! (Android)</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">Player Promise</span>
+              <span class="telemetry-value">Family-Safe · Zero Forced Ads</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. ABOUT / STUDIO PHILOSOPHY
+         ==================================================================== -->
+    <section id="studio" class="section" aria-labelledby="studio-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 // Studio</span>
+          <h2 id="studio-heading" class="section-title">Crafted with care in Tāmaki Makaurau.</h2>
+          <p class="section-lead">
+            Playful design meets disciplined technical art — built independently for players of every age.
+          </p>
+        </div>
+
+        <div class="studio-grid">
+          <div class="studio-narrative reveal">
+            <p>
+              <strong>NimbleBay Studios</strong> is an independent mobile game studio based in
+              Auckland, New Zealand. We focus on creating vibrant, tactile 3D arcade experiences
+              that feel great from the very first swipe — games kids love to play and parents can
+              hand over with complete peace of mind.
+            </p>
+            <p>
+              Every detail matters to us: expressive stylized art, sunlit local character, responsive
+              controls, and rock-solid performance on everyday phones. We believe great free-to-play
+              mobile games should respect the player's time and privacy — never ambushing families
+              with forced pop-up ads or invasive tracking.
+            </p>
+          </div>
+
+          <aside class="card studio-spec-card reveal" aria-label="Studio Facts">
+            <div class="spec-card-header">
+              <span class="spec-card-title">Studio Profile // NZ-AKL</span>
+              <span class="spec-card-badge">Independent</span>
+            </div>
+            <ul class="spec-list">
+              <li class="spec-row">
+                <span class="spec-key">Location</span>
+                <span class="spec-val">Auckland, New Zealand</span>
+              </li>
+              <li class="spec-row">
+                <span class="spec-key">Focus</span>
+                <span class="spec-val">Stylized 3D Mobile Games</span>
+              </li>
+              <li class="spec-row">
+                <span class="spec-key">Target Audience</span>
+                <span class="spec-val">Everyone / Family-Friendly</span>
+              </li>
+              <li class="spec-row">
+                <span class="spec-key">Privacy Standard</span>
+                <span class="spec-val">Zero PII · Local Saves Only</span>
+              </li>
+              <li class="spec-row">
+                <span class="spec-key">Monetization Ethos</span>
+                <span class="spec-val">Optional Rewarded Ads Only</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. FLAGSHIP GAME SPOTLIGHT — TROLLEY RUSH!
+         ==================================================================== -->
+    <section id="games" class="section" aria-labelledby="games-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 // Flagship Game</span>
+          <h2 id="games-heading" class="section-title">Trolley Rush!</h2>
+          <p class="section-lead">
+            World Tour: Auckland — Our debut 3D endless runner through the landmarks and coastal streets of New Zealand's City of Sails.
+          </p>
+        </div>
+
+        <article class="card game-showcase reveal">
+          <div class="game-banner-wrap">
+            <img
+              class="game-banner-img"
+              src="./assets/trolley-rush-feature.jpg"
+              alt="Trolley Rush! World Tour Auckland feature artwork showing a joyful toddler riding a shopping trolley past the Sky Tower"
+              width="1024"
+              height="500"
+              loading="lazy"
+            />
+            <span class="game-banner-tag">Coming Soon · Android</span>
+          </div>
+
+          <div class="game-body">
+            <div class="game-identity">
+              <div class="game-title-group">
+                <img
+                  class="game-app-icon"
+                  src="./assets/trolley-rush-icon.jpg"
+                  alt="Trolley Rush! app icon"
+                  width="78"
+                  height="78"
+                  loading="lazy"
+                />
+                <div>
+                  <h3 class="game-name">Trolley Rush!</h3>
+                  <p class="game-subtitle">World Tour: Auckland</p>
+                  <div class="game-meta-line">
+                    <span>com.nimblebaystudios.trolleyrush</span>
+                    <span>•</span>
+                    <span>3D Endless Runner</span>
+                    <span>•</span>
+                    <span>Everyone (Family-Safe)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="game-cta-group">
+                <!-- ===========================================================
+                     UPDATE GOOGLE PLAY LINK HERE ONCE LIVE:
+                     Replace the <span class="btn btn-play-soon"> block below
+                     with an <a> link pointing to your Google Play Store page:
+
+                     <a class="btn btn-primary"
+                        href="https://play.google.com/store/apps/details?id=com.nimblebaystudios.trolleyrush"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                       Get it on Google Play
+                     </a>
+                     =========================================================== -->
+                <span class="btn btn-play-soon" role="status" aria-label="Coming soon on Google Play">
+                  <svg class="icon-svg-lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm11.24 11.242l2.773 2.772-10.76 6.082 7.987-8.854zm3.78-2.138l2.228 1.26c.73.412.73 1.464 0 1.876l-2.228 1.26-3.033-3.033 3.033-1.363zM6.863 2.09l10.76 6.082-2.773 2.772-7.987-8.854z" />
+                  </svg>
+                  <span class="play-btn-meta">
+                    <span class="play-btn-kicker">Android Launch</span>
+                    <span class="play-btn-label">Coming Soon on Google Play</span>
+                  </span>
+                </span>
+              </div>
+            </div>
+
+            <p class="game-pitch">
+              Hold onto the handlebar — the world's cheekiest toddler has escaped in a runaway
+              shopping trolley! Swipe across sunny Auckland streets, launch off ramps, fling juicy
+              tomatoes at unsuspecting shoppers, and outrun frantic Mum across iconic local
+              landmarks from golden sunrise to glowing city nights.
+            </p>
+
+            <div class="game-features-grid">
+              <div class="feature-pill-card">
+                <h4><span class="feature-dot" aria-hidden="true"></span>Iconic Auckland World Tour</h4>
+                <p>
+                  Race past the Sky Tower, cruise over the Harbour Bridge above sparkling Waitematā
+                  Harbour, zoom down the Pink Lightpath, and weave past local Kiwi shops.
+                </p>
+              </div>
+              <div class="feature-pill-card">
+                <h4><span class="feature-dot feature-dot-gold" aria-hidden="true"></span>Live-3D Showroom Shop</h4>
+                <p>
+                  Unlock 6 custom trolleys (including All Blacks &amp; Pacific Turbo), 6 toddler
+                  outfits, upgradeable Super Rocket / Coin Magnet / Bubble Shield boosts, and run
+                  gadgets.
+                </p>
+              </div>
+              <div class="feature-pill-card">
+                <h4><span class="feature-dot" aria-hidden="true"></span>Challenges &amp; 7-Day Streaks</h4>
+                <p>
+                  Complete Daily &amp; Weekly Challenges to permanently level up your Score
+                  Multiplier from x1 to x10, plus 7-Day Daily Streak rewards and a Day 7 Mega Prize.
+                </p>
+              </div>
+              <div class="feature-pill-card">
+                <h4><span class="feature-dot feature-dot-gold" aria-hidden="true"></span>Zero Forced Ads · Family-Safe</h4>
+                <p>
+                  Uninterrupted gameplay with zero pop-ups or banners. Watch strictly optional,
+                  G-rated rewarded videos only when you choose a Super Start, Revive, or 2x Points.
+                </p>
+              </div>
+            </div>
+
+            <!-- ===============================================================
+                 GAMEPLAY SCREENSHOTS AREA (EASY TO UPDATE LATER)
+                 To add a real phone screenshot later:
+                 1. Save your screenshot into website/assets/ (e.g. shot-1.jpg)
+                 2. Inside any <div class="screenshot-slot"> below, replace the
+                    three <span> placeholder lines with:
+                    <img src="./assets/shot-1.jpg" alt="Trolley Rush gameplay screenshot" loading="lazy" />
+                 =============================================================== -->
+            <div class="screenshots-header">
+              <h4 class="screenshots-title">Gameplay Preview Frames</h4>
+              <span class="screenshots-note">Portrait captures · 1080 × 2400 coming at launch</span>
+            </div>
+
+            <div class="screenshots-grid">
+              <div class="screenshot-slot">
+                <span class="slot-index">CAPTURE // 01</span>
+                <span class="slot-label">Sky Tower Sprint</span>
+                <span class="slot-caption">Downtown Auckland skyline at golden morning light</span>
+              </div>
+              <div class="screenshot-slot">
+                <span class="slot-index">CAPTURE // 02</span>
+                <span class="slot-label">Harbour Bridge Run</span>
+                <span class="slot-caption">High-speed ramps above Waitematā Harbour</span>
+              </div>
+              <div class="screenshot-slot">
+                <span class="slot-index">CAPTURE // 03</span>
+                <span class="slot-label">Pink Lightpath</span>
+                <span class="slot-caption">Neon twilight dash &amp; tomato splat combos</span>
+              </div>
+              <div class="screenshot-slot">
+                <span class="slot-index">CAPTURE // 04</span>
+                <span class="slot-label">Live-3D Showroom</span>
+                <span class="slot-caption">Custom trolleys, Kiwi themes &amp; boost upgrades</span>
+              </div>
+            </div>
+
+            <div class="game-footer-bar">
+              <span>Built for Android · Offline single-player supported</span>
+              <div class="game-footer-links">
+                <a href="./privacy/">Privacy Policy</a>
+                <a href="./privacy/#data-deletion">Data Deletion Info</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. TECH & CRAFT STRIP
+         ==================================================================== -->
+    <section id="craft" class="section" aria-labelledby="craft-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 // Tech &amp; Craft</span>
+          <h2 id="craft-heading" class="section-title">Engineered for feel, speed, and trust.</h2>
+          <p class="section-lead">
+            Small team discipline means every shader, frame budget, and player decision is intentional.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="card craft-card reveal">
+            <div class="craft-top">
+              <div class="craft-icon-wrap" aria-hidden="true">
+                <svg class="icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <span class="craft-num">CRAFT // 01</span>
+            </div>
+            <h3>3D Stylized Art &amp; Lighting</h3>
+            <p>
+              Clean geometric silhouettes, warm coastal colour grading, and dynamic day-to-night
+              transitions that make every landmark readable at full sprint speed.
+            </p>
+            <div class="craft-tags">
+              <span class="tag">Stylized 3D</span>
+              <span class="tag">Dynamic Lighting</span>
+              <span class="tag">Visual Clarity</span>
+            </div>
+          </article>
+
+          <article class="card craft-card reveal">
+            <div class="craft-top">
+              <div class="craft-icon-wrap is-gold" aria-hidden="true">
+                <svg class="icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <span class="craft-num">CRAFT // 02</span>
+            </div>
+            <h3>60fps Mobile Optimization</h3>
+            <p>
+              Disciplined draw calls, lightweight geometry, jump buffering, and responsive swipe
+              controls tuned to run smoothly across both flagship and everyday Android devices.
+            </p>
+            <div class="craft-tags">
+              <span class="tag">60 FPS Target</span>
+              <span class="tag">Low Footprint</span>
+              <span class="tag">Responsive Input</span>
+            </div>
+          </article>
+
+          <article class="card craft-card reveal">
+            <div class="craft-top">
+              <div class="craft-icon-wrap" aria-hidden="true">
+                <svg class="icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="craft-num">CRAFT // 03</span>
+            </div>
+            <h3>Family-First, No Forced Ads</h3>
+            <p>
+              Zero login walls, zero personal data collection, and zero Advertising ID tracking.
+              Ads are strictly optional, G-rated rewarded videos — never surprise interruptions.
+            </p>
+            <div class="craft-tags">
+              <span class="tag">COPPA / GDPR-K</span>
+              <span class="tag">No AD_ID</span>
+              <span class="tag">Play Families Safe</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. CONTACT & SUPPORT SECTION
+         ==================================================================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="card contact-panel reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">04 // Contact &amp; Support</span>
+            <h2 id="contact-heading">Questions, feedback, or parent support?</h2>
+            <p>
+              Whether you've spotted a bug in Trolley Rush!, have a question about our family
+              privacy practices, or just want to say kia ora from anywhere in the world — drop us a
+              note directly.
+            </p>
+          </div>
+
+          <div class="contact-box">
+            <span class="contact-label">Direct Studio &amp; Support Email</span>
+            <!-- ===============================================================
+                 UPDATE EMAIL HERE IF YOUR FINAL GMAIL DIFFERS:
+                 Update nimblebaystudios@gmail.com in the 3 places below
+                 (href, link text, and data-email) AND in privacy/index.html.
+                 =============================================================== -->
+            <a class="contact-email-link" href="mailto:nimblebaystudios@gmail.com">
+              nimblebaystudios@gmail.com
+            </a>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-small" href="mailto:nimblebaystudios@gmail.com">
+                Send Email
+              </a>
+              <button
+                id="copy-email-btn"
+                class="btn btn-secondary btn-small"
+                type="button"
+                data-email="nimblebaystudios@gmail.com"
+              >
+                Copy Address
+              </button>
+            </div>
+            <div id="copy-email-feedback" class="copy-feedback" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="footer-brand" href="#top">
+          <img
+            src="./assets/nimblebay-icon.png"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+          />
+          <span>NimbleBay Studios</span>
+        </a>
+        <span class="footer-meta">Auckland, New Zealand · &copy; 2026 NimbleBay Studios. All rights reserved.</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#studio">Studio</a>
+        <a href="#games">Trolley Rush!</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./privacy/#data-deletion">Data Deletion</a>
+        <a href="mailto:nimblebaystudios@gmail.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
