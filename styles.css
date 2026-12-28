@@ -401,8 +401,8 @@ a:hover {
 /* ---------- Featured Game ---------- */
 
 .featured-game {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  display: flex;
+  flex-direction: column;
   background: var(--bg-card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -412,29 +412,38 @@ a:hover {
 
 .featured-game-media {
   position: relative;
+  width: 100%;
+  aspect-ratio: 1024 / 500;
   background: #080b14;
-  min-height: 300px;
+  border-bottom: 1px solid var(--line);
 }
 
 .featured-game-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .featured-game-body {
   padding: 36px;
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 28px 44px;
+  align-items: start;
+}
+
+.game-main-col {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 28px;
+  gap: 22px;
 }
 
 .game-header-row {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-bottom: 18px;
+  margin-bottom: 0;
 }
 
 .game-thumb {
@@ -447,7 +456,7 @@ a:hover {
 
 .game-title {
   margin: 0 0 4px;
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.1;
@@ -463,19 +472,22 @@ a:hover {
 }
 
 .game-summary {
-  margin: 0 0 22px;
+  margin: 0;
   font-size: 0.96rem;
   color: var(--text-secondary);
   line-height: 1.7;
+  max-width: 64ch;
 }
 
 .game-facts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 20px;
+  gap: 18px 20px;
   margin: 0;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
+  padding: 20px 24px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
 }
 
 .game-facts dt {
@@ -484,11 +496,12 @@ a:hover {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--text-muted);
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 
 .game-facts dd {
   margin: 0;
+  margin-inline-start: 0;
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--text);
@@ -924,13 +937,9 @@ a:hover {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {
-  .featured-game,
+  .featured-game-body,
   .studio-grid {
     grid-template-columns: 1fr;
-  }
-
-  .featured-game-media {
-    min-height: 240px;
   }
 
   .studio-grid {
