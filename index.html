@@ -8,17 +8,26 @@
     content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"
   />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="theme-color" content="#08080a" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
   <title>NimbleBay Studios</title>
   <meta
     name="description"
-    content="NimbleBay Studios — Game studio based in Auckland, New Zealand. Creators of Trolley Rush!"
+    content="NimbleBay Studios — Independent mobile and PC game studio. Creators of Trolley Rush!"
   />
+  <link rel="canonical" href="https://www.nimblebaystudios.com/" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.nimblebaystudios.com/" />
   <meta property="og:title" content="NimbleBay Studios" />
-  <meta property="og:description" content="Game studio based in Auckland, New Zealand. Creators of Trolley Rush!" />
-  <meta property="og:image" content="./assets/trolley-rush-feature.jpg" />
+  <meta property="og:description" content="Independent mobile and PC game studio. Creators of Trolley Rush!" />
+  <meta property="og:image" content="https://www.nimblebaystudios.com/assets/og-studio.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@NimbleBayStudio" />
+  <meta name="twitter:title" content="NimbleBay Studios" />
+  <meta name="twitter:description" content="Independent mobile and PC game studio." />
+  <meta name="twitter:image" content="https://www.nimblebaystudios.com/assets/og-studio.jpg" />
 
   <link rel="icon" href="./favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
@@ -34,13 +43,14 @@
     <div class="container nav-inner">
       <a class="brand-link" href="#top" aria-label="NimbleBay Studios Home">
         <img
-          class="brand-icon"
-          src="./assets/nimblebay-icon.png"
-          alt="NimbleBay Studios"
+          class="brand-mark"
+          src="./assets/nimblebay-mark.png"
+          alt=""
           width="32"
-          height="32"
+          height="24"
+          aria-hidden="true"
         />
-        <span class="brand-wordmark">NimbleBay Studios</span>
+        <span class="brand-wordmark">NimbleBay <span>Studios</span></span>
       </a>
 
       <button
@@ -61,9 +71,19 @@
       <nav aria-label="Primary Navigation">
         <ul id="nav-links" class="nav-links">
           <li><a href="#games">Games</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#support">Support</a></li>
+          <li><a href="#studio">Studio</a></li>
+          <li><a href="#contact">Contact</a></li>
           <li><a href="./privacy/">Privacy</a></li>
+          <li>
+            <a
+              class="nav-cta"
+              href="https://discord.gg/XAf8yPePFe"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Discord
+            </a>
+          </li>
         </ul>
       </nav>
     </div>
@@ -71,51 +91,59 @@
 
   <main id="main-content">
     <!-- ====================================================================
-         FEATURED RELEASE HERO
+         HERO — FEATURED RELEASE
          ==================================================================== -->
     <section id="top" class="hero" aria-label="Featured Game">
       <div class="hero-media" aria-hidden="true">
         <img
           class="hero-bg-img"
-          src="./assets/trolley-rush-feature.jpg"
+          src="./assets/trolley-rush-hero.jpg"
           alt=""
-          width="1024"
-          height="500"
+          width="1600"
+          height="780"
+          fetchpriority="high"
         />
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="container">
         <div class="hero-content">
-          <span class="kicker">Coming Soon · Android</span>
+          <span class="kicker">Coming Soon &middot; Android</span>
           <h1 class="hero-title">Trolley Rush!</h1>
           <p class="hero-desc">
-            Race through the streets and landmarks of Auckland in a runaway shopping trolley.
-            Dodge traffic, launch off ramps, and stay ahead of Mum.
+            Steer a runaway shopping trolley down Auckland streets. Dodge traffic,
+            fling tomatoes, launch off ramps, and stay ahead of Mum.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#games">View Game</a>
-            <a class="btn btn-outline" href="#about">About the Studio</a>
+            <a
+              class="btn btn-outline"
+              href="https://discord.gg/XAf8yPePFe"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Join Android Playtest
+            </a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         GAMES CATALOGUE
+         GAMES
          ==================================================================== -->
     <section id="games" class="section" aria-labelledby="games-heading">
       <div class="container">
         <div class="section-bar">
           <h2 id="games-heading" class="section-heading">Games</h2>
-          <span class="section-meta">Catalogue</span>
+          <span class="section-meta">01 &middot; Upcoming Release</span>
         </div>
 
         <article class="featured-game">
           <div class="featured-game-media">
             <img
               src="./assets/trolley-rush-feature.jpg"
-              alt="Trolley Rush! World Tour Auckland artwork"
+              alt="Trolley Rush! World Tour Auckland key art"
               width="1024"
               height="500"
               loading="lazy"
@@ -127,10 +155,10 @@
               <div class="game-header-row">
                 <img
                   class="game-thumb"
-                  src="./assets/trolley-rush-icon.jpg"
-                  alt="Trolley Rush! icon"
-                  width="58"
-                  height="58"
+                  src="./assets/trolley-rush-icon.png"
+                  alt="Trolley Rush! app icon"
+                  width="56"
+                  height="56"
                   loading="lazy"
                 />
                 <div>
@@ -140,35 +168,35 @@
               </div>
 
               <p class="game-summary">
-                A fast-paced endless runner set across Auckland landmarks — from the Sky Tower and
-                Waitematā Harbour Bridge to the Pink Lightpath. Unlock custom trolleys and outfits,
-                tackle daily and weekly challenges, and play uninterrupted without forced ads.
+                A 3D arcade endless runner set across Auckland streets, the Pink Lightpath,
+                Victoria Park Tunnel, and Waitemat&#257; Harbour Bridge. Unlock custom trolleys
+                and outfits with in-game coins, complete daily challenges, and play offline
+                with zero forced ads.
               </p>
 
-              <div class="game-facts">
+              <dl class="game-facts">
                 <div>
-                  <span class="fact-label">Platform</span>
-                  <span class="fact-value">Android</span>
+                  <dt>Platform</dt>
+                  <dd>Android</dd>
                 </div>
                 <div>
-                  <span class="fact-label">Genre</span>
-                  <span class="fact-value">Arcade Runner</span>
+                  <dt>Genre</dt>
+                  <dd>3D Arcade Runner</dd>
                 </div>
                 <div>
-                  <span class="fact-label">Rating</span>
-                  <span class="fact-value">Everyone</span>
+                  <dt>Price</dt>
+                  <dd>Free &middot; No Forced Ads</dd>
                 </div>
                 <div>
-                  <span class="fact-label">Release</span>
-                  <span class="fact-value">Coming Soon</span>
+                  <dt>Status</dt>
+                  <dd>Closed Testing</dd>
                 </div>
-              </div>
+              </dl>
             </div>
 
             <div class="game-actions">
               <!-- =============================================================
-                   UPDATE GOOGLE PLAY LINK HERE ONCE LIVE:
-                   Replace the <span class="btn btn-muted"> below with:
+                   REPLACE WITH LIVE GOOGLE PLAY LINK ONCE PUBLISHED:
                    <a class="btn btn-primary"
                       href="https://play.google.com/store/apps/details?id=com.nimblebaystudios.trolleyrush"
                       target="_blank"
@@ -177,92 +205,159 @@
                    </a>
                    ============================================================= -->
               <span class="btn btn-muted" role="status">Coming Soon on Google Play</span>
+              <a
+                class="btn btn-outline"
+                href="https://discord.gg/XAf8yPePFe"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Join Playtest
+              </a>
               <a class="text-link" href="./privacy/">Privacy Policy</a>
             </div>
           </div>
         </article>
 
-        <!-- Upcoming studio slate — swap titles & art in as projects are announced -->
-        <div class="slate-grid">
-          <article class="slate-card">
-            <div>
-              <h3 class="slate-card-title">Unannounced Project</h3>
-              <p class="slate-card-sub">Original title currently in production.</p>
-            </div>
-            <span class="slate-status">In Development</span>
-          </article>
+        <!-- Real In-Game Screenshots -->
+        <div class="gallery-block" aria-label="Trolley Rush! Gameplay Screenshots">
+          <div class="gallery-bar">
+            <span class="section-meta">In-Game Screenshots</span>
+            <span class="gallery-hint">Click any screen to expand</span>
+          </div>
 
-          <article class="slate-card">
-            <div>
-              <h3 class="slate-card-title">Unannounced Project</h3>
-              <p class="slate-card-sub">Original title currently in production.</p>
-            </div>
-            <span class="slate-status">In Development</span>
-          </article>
+          <div class="screenshot-grid">
+            <button
+              class="shot-card"
+              type="button"
+              data-lightbox-src="./assets/trolley-rush-screen-1.jpg"
+              data-lightbox-caption="Trolley Rush! — Auckland morning run with jump ramp and Sky Tower"
+              aria-label="Expand screenshot: Auckland streets gameplay"
+            >
+              <img
+                src="./assets/trolley-rush-screen-1.jpg"
+                alt="Trolley Rush! gameplay on sunny Auckland streets with jump ramp and Sky Tower"
+                width="540"
+                height="960"
+                loading="lazy"
+              />
+            </button>
+
+            <button
+              class="shot-card"
+              type="button"
+              data-lightbox-src="./assets/trolley-rush-screen-2.jpg"
+              data-lightbox-caption="Trolley Rush! — Racing beneath the Pink Lightpath (Te Ara i Whiti)"
+              aria-label="Expand screenshot: Pink Lightpath gameplay"
+            >
+              <img
+                src="./assets/trolley-rush-screen-2.jpg"
+                alt="Trolley Rush! gameplay passing beneath the Pink Lightpath overhead gantry"
+                width="540"
+                height="960"
+                loading="lazy"
+              />
+            </button>
+
+            <button
+              class="shot-card"
+              type="button"
+              data-lightbox-src="./assets/trolley-rush-screen-3.jpg"
+              data-lightbox-caption="Trolley Rush! — Super Rocket boost entering Victoria Park Tunnel"
+              aria-label="Expand screenshot: Super Rocket boost gameplay"
+            >
+              <img
+                src="./assets/trolley-rush-screen-3.jpg"
+                alt="Trolley Rush! Super Rocket boost charging into Victoria Park Tunnel"
+                width="540"
+                height="960"
+                loading="lazy"
+              />
+            </button>
+
+            <button
+              class="shot-card"
+              type="button"
+              data-lightbox-src="./assets/trolley-rush-screen-4.jpg"
+              data-lightbox-caption="Trolley Rush! — Live 3D Showroom for trolleys and outfits"
+              aria-label="Expand screenshot: 3D Showroom custom trolleys"
+            >
+              <img
+                src="./assets/trolley-rush-screen-4.jpg"
+                alt="Trolley Rush! 3D Showroom displaying unlockable trolleys and outfits"
+                width="540"
+                height="960"
+                loading="lazy"
+              />
+            </button>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ====================================================================
-         ABOUT
-         ==================================================================== -->
-    <section id="about" class="section" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="section-bar">
-          <h2 id="about-heading" class="section-heading">About</h2>
-          <span class="section-meta">Auckland, New Zealand</span>
-        </div>
-
-        <div class="studio-layout">
+        <!-- Minimal Upcoming Slate Notice -->
+        <div class="slate-strip">
           <div>
-            <p class="studio-statement">
-              NimbleBay Studios is a game studio based in Auckland, New Zealand, creating original
-              titles for mobile and PC.
-            </p>
-            <p class="studio-body">
-              We focus on tightly crafted gameplay, distinctive worlds, and player-friendly design
-              across every project we ship.
-            </p>
+            <p class="slate-title">More titles in development</p>
+            <p class="slate-sub">Additional mobile and PC games are currently in production.</p>
           </div>
-
-          <div class="studio-details">
-            <div class="detail-row">
-              <span class="detail-key">Location</span>
-              <span class="detail-val">Auckland, New Zealand</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-key">Platforms</span>
-              <span class="detail-val">Mobile &amp; PC</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-key">First Release</span>
-              <span class="detail-val">Trolley Rush!</span>
-            </div>
-          </div>
+          <a
+            class="text-link"
+            href="https://discord.gg/XAf8yPePFe"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Follow Updates on Discord &rarr;
+          </a>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         SUPPORT & INQUIRIES
+         STUDIO & CONTACT
          ==================================================================== -->
-    <section id="support" class="section" aria-labelledby="support-heading">
+    <section id="studio" class="section" aria-labelledby="studio-heading">
       <div class="container">
-        <div class="support-band">
-          <div class="support-copy">
-            <h2 id="support-heading" class="section-heading">Support &amp; Inquiries</h2>
-            <p>
-              For player support, bug reports, privacy requests, or general inquiries, contact our
-              team directly.
-            </p>
+        <div class="studio-grid">
+          <div class="studio-intro">
+            <span class="section-meta">Studio</span>
+            <h2 id="studio-heading" class="studio-statement">
+              NimbleBay Studios is an independent game studio building original games for mobile and PC.
+            </h2>
+
+            <ul class="social-list" aria-label="Official Social Channels">
+              <li>
+                <a href="https://discord.gg/XAf8yPePFe" target="_blank" rel="noopener noreferrer">Discord</a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/nimblebaystudios" target="_blank" rel="noopener noreferrer">Facebook</a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/nimblebaystudios/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@NimbleBayStudios" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </li>
+              <li>
+                <a href="https://www.tiktok.com/@nimblebaystudios" target="_blank" rel="noopener noreferrer">TikTok</a>
+              </li>
+              <li>
+                <a href="https://x.com/NimbleBayStudio" target="_blank" rel="noopener noreferrer">X</a>
+              </li>
+              <li>
+                <a href="https://www.threads.com/@nimblebaystudios" target="_blank" rel="noopener noreferrer">Threads</a>
+              </li>
+              <li>
+                <a href="https://github.com/nimblebaystudios" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </li>
+            </ul>
           </div>
 
-          <div class="support-actions">
+          <div id="contact" class="contact-card">
+            <span class="section-meta">Contact</span>
+            <p class="contact-note">Player support, press, and general inquiries.</p>
             <a class="support-email" href="mailto:nimblebaystudios@gmail.com">
               nimblebaystudios@gmail.com
             </a>
             <div class="support-btn-row">
-              <a class="btn btn-primary btn-sm" href="mailto:nimblebaystudios@gmail.com">Email Support</a>
+              <a class="btn btn-primary btn-sm" href="mailto:nimblebaystudios@gmail.com">Email</a>
               <button
                 id="copy-email-btn"
                 class="btn btn-outline btn-sm"
@@ -284,20 +379,20 @@
       <div class="footer-top">
         <a class="brand-link" href="#top">
           <img
-            class="brand-icon"
-            src="./assets/nimblebay-icon.png"
+            class="brand-mark"
+            src="./assets/nimblebay-mark.png"
             alt=""
-            width="28"
-            height="28"
+            width="26"
+            height="20"
             aria-hidden="true"
           />
-          <span class="brand-wordmark">NimbleBay Studios</span>
+          <span class="brand-wordmark">NimbleBay <span>Studios</span></span>
         </a>
 
         <nav class="footer-links" aria-label="Footer Navigation">
           <a href="#games">Games</a>
-          <a href="#about">About</a>
-          <a href="#support">Support</a>
+          <a href="#studio">Studio</a>
+          <a href="#contact">Contact</a>
           <a href="./privacy/">Privacy Policy</a>
           <a href="./privacy/#data-deletion">Data Deletion</a>
         </nav>
@@ -305,9 +400,24 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 NimbleBay Studios. All rights reserved.</span>
-        <span>Auckland, New Zealand</span>
+        <span>New Zealand</span>
       </div>
     </div>
   </footer>
+
+  <!-- Native HTML Dialog Lightbox for Gameplay Screenshots -->
+  <dialog id="lightbox" class="lightbox" aria-label="Screenshot preview">
+    <div class="lightbox-frame">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <div class="lightbox-controls">
+          <button id="lightbox-prev" class="lightbox-btn" type="button" aria-label="Previous screenshot">&larr;</button>
+          <button id="lightbox-next" class="lightbox-btn" type="button" aria-label="Next screenshot">&rarr;</button>
+          <button id="lightbox-close" class="lightbox-btn" type="button" aria-label="Close preview">&times;</button>
+        </div>
+      </div>
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+    </div>
+  </dialog>
 </body>
 </html>

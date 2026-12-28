@@ -57,6 +57,51 @@
     sections.forEach((sec) => observer.observe(sec));
   }
 
+  /* Native Dialog Lightbox for Gameplay Screenshots */
+  const dialog = document.getElementById("lightbox");
+  const dialogImg = document.getElementById("lightbox-img");
+  const dialogCaption = document.getElementById("lightbox-caption");
+  const prevBtn = document.getElementById("lightbox-prev");
+  const nextBtn = document.getElementById("lightbox-next");
+  const closeBtn = document.getElementById("lightbox-close");
+  const shotButtons = Array.from(document.querySelectorAll("[data-lightbox-src]"));
+
+  if (dialog && dialogImg && dialogCaption && shotButtons.length > 0 && typeof dialog.showModal === "function") {
+    let currentIndex = 0;
+
+    const showShot = (index) => {
+      currentIndex = (index + shotButtons.length) % shotButtons.length;
+      const btn = shotButtons[currentIndex];
+      const src = btn.getAttribute("data-lightbox-src") || "";
+      const caption = btn.getAttribute("data-lightbox-caption") || "";
+      dialogImg.src = src;
+      dialogImg.alt = caption;
+      dialogCaption.textContent = caption;
+    };
+
+    shotButtons.forEach((btn, idx) => {
+      btn.addEventListener("click", () => {
+        showShot(idx);
+        dialog.showModal();
+      });
+    });
+
+    if (prevBtn) prevBtn.addEventListener("click", () => showShot(currentIndex - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => showShot(currentIndex + 1));
+    if (closeBtn) closeBtn.addEventListener("click", () => dialog.close());
+
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) {
+        dialog.close();
+      }
+    });
+
+    dialog.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") showShot(currentIndex - 1);
+      if (event.key === "ArrowRight") showShot(currentIndex + 1);
+    });
+  }
+
   /* Copy Support Email */
   const copyBtn = document.getElementById("copy-email-btn");
   const copyFeedback = document.getElementById("copy-email-feedback");
