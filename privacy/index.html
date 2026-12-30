@@ -139,21 +139,23 @@
           <h3>Trolley Rush! (<code>com.nimblebaystudios.trolleyrush</code>)</h3>
           <ul>
             <li>
-              <strong>Google Play Families Policy &amp; Children's Privacy:</strong> Designed for
-              players of all ages and built to comply with COPPA, GDPR-K, and Google Play's
-              Families Policy. There is no chat, user-generated content, or account login.
+              <strong>Mixed Audience &amp; Neutral Age Screen (COPPA / GDPR-K / Google Play Families Policy):</strong>
+              Designed for players of all ages with no account login, chat, or user-generated
+              content. On first launch, a neutral birth-year screen runs before any advertising SDK
+              initializes.
             </li>
             <li>
-              <strong>Family-Safe Optional Ads Only:</strong> Offers strictly optional Rewarded
-              Video Ads (such as Super Start, Revive, or 2x Points) with zero forced pop-up or
-              banner ads. All ad requests enforce Google Mobile Ads' child-directed and
-              general-audience flags (<code>MAX_AD_CONTENT_RATING_G</code> and non-personalized
-              treatment) using Google's Families-certified AdMob SDK.
+              <strong>Under-13 Players:</strong> Automatically routed to Google's Families-certified
+              AdMob SDK with child-directed and under-age-of-consent flags enabled
+              (<code>MAX_AD_CONTENT_RATING_G</code>, non-personalized ads only, Advertising ID
+              suppressed, and external sharing hidden).
             </li>
             <li>
-              <strong>No Android Advertising ID (AD_ID):</strong> The app explicitly removes
-              <code>com.google.android.gms.permission.AD_ID</code> and does not transmit
-              Advertising IDs for profiling or cross-app tracking.
+              <strong>Verified 13+ Players:</strong> Runs Google UMP consent where required (e.g.,
+              EEA/UK/Switzerland) and offers strictly optional Rewarded Video Ads (Super Start,
+              Revive, or 2x Points) with zero forced pop-up or banner ads. Google AdMob may process
+              Advertising ID / App Set ID, approximate IP-based location, and ad diagnostics for
+              verified 13+ players strictly for ad delivery, measurement, and fraud prevention.
             </li>
             <li>
               <strong>Device Permissions:</strong> Uses <em>Internet Access</em> solely to load
